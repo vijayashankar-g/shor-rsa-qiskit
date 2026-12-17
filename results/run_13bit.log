@@ -1,0 +1,10 @@
+Alice: N = 8137 (13-bit), e = 65537, message encrypted one character per block
+Eve sees: N = 8137, e = 65537, ciphertext = [2254, 2609, 4765, 5136, 8028, 5136, 6252, 8028, 4885, 4765, 3840, 2254, 5922]
+
+Shor's algorithm: 29-qubit circuit, 26 measurement rounds per shot, backend = gpu
+    round  1/26     26.1 s    round  2/26     60.0 s    round  3/26     96.4 s    round  4/26    137.4 s    round  5/26    179.4 s    round  6/26    222.8 s    round  7/26    267.6 s    round  8/26    304.9 s    round  9/26    355.3 s    round 10/26    392.2 s    round 11/26    440.6 s    round 12/26    481.3 s    round 13/26    525.3 s    round 14/26    566.1 s    round 15/26    601.9 s    round 16/26    642.7 s    round 17/26    688.3 s    round 18/26    725.1 s    round 19/26    768.1 s    round 20/26    809.6 s    round 21/26    852.5 s    round 22/26    890.4 s    round 23/26    929.8 s    round 24/26    975.4 s    round 25/26   1017.2 s    round 26/26   1055.4 s  a =  2654  shot 1: y =   3390870  y/2^26 ≈     67/1326  r =  1326  factors found  [1055.4 s]
+
+period r = 1326 → N = 8137 = 79 × 103 → d = 4157
+decrypted: 'SHIP PQ FIRST'
+total: 1055 s (17.6 min), 1 shot(s), 1 value(s) of a
+wrote results/rsa_13bit.json

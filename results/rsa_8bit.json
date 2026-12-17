@@ -1,0 +1,50 @@
+{
+  "N": 143,
+  "bits": 8,
+  "e": 65537,
+  "qubits": 19,
+  "rounds_per_shot": 16,
+  "backend": "aer",
+  "seed": 7,
+  "message": "SHIP PQ FIRST",
+  "ciphertext": [
+    96,
+    63,
+    138,
+    97,
+    54,
+    97,
+    126,
+    54,
+    5,
+    138,
+    36,
+    96,
+    28
+  ],
+  "shots": [
+    {
+      "a": 84,
+      "y": 27307,
+      "r": 60,
+      "outcome": "factors found",
+      "seconds": 9.1
+    }
+  ],
+  "period": 60,
+  "factors": [
+    11,
+    13
+  ],
+  "d": 113,
+  "decrypted": "SHIP PQ FIRST",
+  "attack_seconds": 9.1,
+  "machine": {
+    "os": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+    "cpu_cores": 14,
+    "chip": "Apple M4 Pro",
+    "ram_gb": 64,
+    "gpu_cores": 20
+  },
+  "when": "2026-12-17 13:50 CST"
+}

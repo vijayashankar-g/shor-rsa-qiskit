@@ -1,0 +1,67 @@
+{
+  "8": {
+    "N": 143,
+    "bits": 8,
+    "qubits": 19,
+    "a": 84,
+    "rounds": 16,
+    "cnots": 132780,
+    "gates": 312074,
+    "count_seconds": 1.1,
+    "gpu_seconds_per_shot": 0.1
+  },
+  "9": {
+    "N": 437,
+    "bits": 9,
+    "qubits": 21,
+    "a": 167,
+    "rounds": 18,
+    "cnots": 204570,
+    "gates": 479253,
+    "count_seconds": 1.6,
+    "gpu_seconds_per_shot": 0.5
+  },
+  "10": {
+    "N": 899,
+    "bits": 10,
+    "qubits": 23,
+    "a": 333,
+    "rounds": 20,
+    "cnots": 292264,
+    "gates": 691052,
+    "count_seconds": 2.2,
+    "gpu_seconds_per_shot": 2.5
+  },
+  "11": {
+    "N": 1961,
+    "bits": 11,
+    "qubits": 25,
+    "a": 665,
+    "rounds": 22,
+    "cnots": 414636,
+    "gates": 978656,
+    "count_seconds": 3.1,
+    "gpu_seconds_per_shot": 12.2
+  },
+  "12": {
+    "N": 4087,
+    "bits": 12,
+    "qubits": 27,
+    "a": 1328,
+    "rounds": 24,
+    "cnots": 561150,
+    "gates": 1333617,
+    "count_seconds": 4.1,
+    "gpu_seconds_per_shot": 89.9
+  },
+  "13": {
+    "N": 8137,
+    "bits": 13,
+    "qubits": 29,
+    "a": 2654,
+    "rounds": 26,
+    "cnots": 750976,
+    "gates": 1783418,
+    "count_seconds": 5.5
+  }
+}

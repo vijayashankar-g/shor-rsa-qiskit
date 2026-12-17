@@ -1,0 +1,19 @@
+[project]
+name = "shor-rsa-qiskit"
+version = "0.1.0"
+description = "Breaking toy RSA keys with a genuine Shor's algorithm circuit in Qiskit"
+requires-python = ">=3.11"
+dependencies = [
+    "qiskit>=2.1",
+    "qiskit-aer>=0.17",
+    "matplotlib>=3.8",
+    "pylatexenc>=2.10",
+    "numpy>=1.26",
+    "mlx>=0.25; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[dependency-groups]
+dev = ["jupyter>=1.0", "nbconvert>=7", "pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
