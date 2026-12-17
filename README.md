@@ -18,6 +18,8 @@ period r = 1326 → N = 8137 = 79 × 103 → d = 4157
 decrypted: 'SHIP PQ FIRST'
 ```
 
+The algorithm and circuit are published work (Shor 1994, Beauregard 2003). This repository is a complete, runnable implementation of them.
+
 **This is a toy key.** Real RSA keys are 2048 bits. Nobody can break those today, on a simulator or on real quantum hardware.
 The point is to see exactly *how* a quantum computer would do it, and why RSA has a deadline (see [What this means](#what-this-means)).
 
